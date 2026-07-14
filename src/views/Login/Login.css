@@ -1,0 +1,66 @@
+.login-container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #fff;
+    border-radius: 20px;
+    margin-top: 5%;
+}
+
+.title-container {
+    text-align: center;
+
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: rgb(163, 163, 144);
+    margin-bottom: 20px;
+}
+
+
+.img-control {
+    width: 70%;
+    height: 70%
+}
+
+.label-contraseña {
+    text-align: end;
+    margin-top: 10px;
+}
+
+.link-control {
+    text-decoration: none;
+    color: #1a65eb;
+}
+
+
+
+.sign-in-button {
+    --background: linear-gradient(to right, #41e96b, #13d85f);
+    margin-bottom: 10px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.social-icons .IonIcon {
+    font-size: 24px;
+    color: #665;
+}
+
+.sign-up-button {
+    --border-color: #ccc;
+    --color: color: rgb(163, 163, 144);
+}

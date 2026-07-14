@@ -1,0 +1,56 @@
+.control-avatar {
+  height: 30px;
+  width: 30px;
+}
+
+.toolbar-control {
+  height: 55px;
+}
+
+.container-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  height: 50px;
+  width: 100%;
+}
+
+.cols-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-control {
+  height: 100%;
+  width: 100%;
+  text-transform: none;
+}
+
+.control-icon-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.control-icon {
+  font-size: 22px;
+  color: rgb(81, 126, 209);
+}
+
+.control-label {
+  font-size: 11px;
+  color: rgb(81, 126, 209);
+}
+
+.control-icon-no-selected {
+  font-size: 22px;
+  color: rgb(202, 202, 202);
+}
+
+.control-label-no-selected {
+  font-size: 11px;
+  color: rgb(202, 202, 202);
+}
